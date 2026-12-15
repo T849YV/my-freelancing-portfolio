@@ -1,32 +1,24 @@
+# Welcome to My Freelancing Portfolio
+
 Hello! I am from Prayagraj, Uttar Pradesh, India.
 
 I am interested in online work, AI tools, data entry, documentation, and language-related projects.
 
-My Skills
+My goal is to provide accurate, reliable, and quality support to clients.
 
-Basic MS Excel
+---
 
-Data Entry
+## My Skills
 
-Hindi and English Language
+- Basic MS Excel
+- Data Entry
+- Hindi and English Language
+- Online Research
+- Documentation
+- AI Tools – Learning and Practice
 
-Online Research
+---
 
-Documentation
-
-AI Tools – Learning and Practice
-
-My Goal
-
-I want to improve my digital skills, work on online projects, and provide reliable support to clients.
-
-Languages
-
-Hindi
-
-English
-
-Thank you for visiting my portfolio!
 ## My Projects
 
 ### 1. Basic Data Entry – Excel
@@ -39,6 +31,8 @@ Thank you for visiting my portfolio!
 
 **Sample File:** [View Excel Sample](Basic_Data_Entry_Sample.xlsx.xlsx)
 
+---
+
 ## My Services
 
 - Data Entry
@@ -48,9 +42,26 @@ Thank you for visiting my portfolio!
 - Document Formatting
 - Basic Documentation
 
+---
+
 ## Current Learning
 
 - Microsoft Excel
 - Google Sheets
 - AI Tools
 - Online Freelancing
+
+---
+
+## Languages
+
+- Hindi
+- English
+
+---
+
+## Contact
+
+For freelance work and project opportunities, please connect with me through GitHub.
+
+Thank you for visiting my portfolio!
